@@ -1,10 +1,16 @@
 ## Pre-requisitos
 
-Antes de começar as configurações necessárias para instalação do projeto, é importante que você tenha instalado em sua máquina o [Docker](https://www.docker.com/). Ele será essencial para controlar todos os serviços/aplicações que o projeto utilizará. Caso você ainda não tenha o Docker instalado em sua máquina basta acessar um dos tutoriais abaixo:
+Antes de começar as configurações necessárias para instalação do projeto, é importante que você tenha instalado em sua máquina todos os pré-requisitos necessários. Abaixo será listados todos os programas requeridos juntos com os tutoriais para sua instalação. 
+
+### Docker
+
+Ele será essencial para controlar todos os serviços/aplicações que o projeto utilizará. Caso você ainda não tenha o Docker instalado em sua máquina basta acessar um dos tutoriais abaixo:
+- Documentação oficial: https://docs.docker.com/
 - Docker Desktop (Windows): https://docs.docker.com/desktop/install/windows-install/
 - Docker Desktop (Linux): https://docs.docker.com/desktop/install/linux-install/
 - Docker CLI (Linux): https://docs.docker.com/engine/install/ubuntu/
 
+### NodeJS
 
 ## Configuração
 
