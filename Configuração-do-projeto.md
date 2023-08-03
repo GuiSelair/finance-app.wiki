@@ -10,19 +10,35 @@ Ele será essencial para controlar todos os serviços/aplicações que o projeto
 - Docker Desktop (Linux): https://docs.docker.com/desktop/install/linux-install/
 - Docker CLI (Linux): https://docs.docker.com/engine/install/ubuntu/
 
-### NodeJS
+## Ambiente de desenvolvimento integrado
 
-Nesse projeto é utilizado o NodeJS na versão 18 como engine javascript.
+Para a configuração do ambiente siga o passo-a-passo abaixo:
 
-- Guia de instalação e download: https://nodejs.org/en/download
+1. Clone o repositório em sua máquina
+2. Abra a pasta onde você clonou o repositório no vscode
+3. Dentro do vscode instale a extensão `Dev Containers`
+4. No vscode faça o seguinte comando: `Ctrl+Shift+P`. Procure pelo comando `Dev Containers: Open Folder in Container` e o selecione.
+5. Caso apareça uma mensagem de erro informando que não foi encontrado o workspaces, clique no botão e selecione a pasta que você clonou do repositório.
+6. O vscode deverá abrir o ambiente do workspace localizado dentro do container Docker. Esse será seu ambiente de desenvolvimento, nele há tudo o que você precisa para programar, versão correto do node, npm, yarn, extensões do vscode, etc.
 
-## Configuração
+Para executar a aplicação temos dois containers separados para cada dominio: api e web.
 
-Siga o passo-a-passo da configuração inicial do projeto:
+Para executar a API, siga os passos:
 
-1. Clone o repositório do _finance.app_ em sua máquina.
-2. Entre no diretório do repositório e execute o comando dentro dos diretórios frontend e backend: `npm install`
-3. Após executar este comando, agora você terá executar o _container_ do banco de dados da aplicação. Execute o seguinte comando em seu terminal: `docker-compose up -d finance_app`
-4. Com o banco de dados rodando, entre no diretório backend e execute o comando: `npm run typeorm migration:run`
-4. Depois disso você executar dentro de cada diretório (frontend e backend) os comandos respectivamente: `npm run dev` e `npm run dev:server`. Cada um dos serviços irá executar em uma terminal diferente.
-5. Se nenhum erro foi exibido o projeto esta pronto para ser utilizado.
+1. Em um terminal, acesse o diretório onde esta o clone do finance.app e execute o comando: `docker-compose up -d api-migration api`
+2. Após tudo ser executado, verifique se o container esta rodando com o comando: `docker-compose ps`. O container do API deverá estar UP.
+
+Para executar a WEB, siga os passos:
+
+1. Em um terminal, acesse o diretório onde esta o clone do finance.app e execute o comando: `docker-compose up -d web`
+2. Após tudo ser executado, verifique se o container esta rodando com o comando: `docker-compose ps`. O container do WEB deverá estar UP.
+
+Após executar todos os comandos acima rodando novamente `docker-compose ps` deve aparecer 4 containers ativos (api, web, workspace e datasource).
+
+A conexão com o banco de dados você pode fazer com o gerenciador de bancos de dados da sua preferência, caso queira uma recomendação utilize o dbeaver ([Instalação](https://dbeaver.io/download/)).
+
+Segue as credenciais para ambiente de desenvolvimento:
+
+**HOST**: localhost
+**USER**: finace
+**PASSWORD**: app
