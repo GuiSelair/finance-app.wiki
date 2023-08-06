@@ -16,10 +16,12 @@ Para a configuração do ambiente siga o passo-a-passo abaixo:
 
 1. Clone o repositório em sua máquina
 2. Abra a pasta onde você clonou o repositório no vscode
+3. Em um terminal dentro do repositório que você clonou execute o seguinte comando para construir os container necessários para o desenvolvimento: `docker-compose up -d workspace api-migration api web`
 3. Dentro do vscode instale a extensão `Dev Containers`
 4. No vscode faça o seguinte comando: `Ctrl+Shift+P`. Procure pelo comando `Dev Containers: Open Folder in Container` e o selecione.
-5. Caso apareça uma mensagem de erro informando que não foi encontrado o workspaces, clique no botão e selecione a pasta que você clonou do repositório.
+5. Caso apareça uma mensagem de erro informando que não foi encontrado o workspaces, clique no botão e selecione a pasta que você clonou do repositório (_finance.app_).
 6. O vscode deverá abrir o ambiente do workspace localizado dentro do container Docker. Esse será seu ambiente de desenvolvimento, nele há tudo o que você precisa para programar, versão correto do node, npm, yarn, extensões do vscode, etc.
+7. Para começar o desenvolvimento basta agora, dentro do container do workspace, ir nos diretórios do _backend_ e _frontend_, executar os comandos para instalar as bibliotecas (`npm i`)
 
 Para executar a aplicação temos dois containers separados para cada dominio: api e web.
 
@@ -42,3 +44,5 @@ Segue as credenciais para ambiente de desenvolvimento:
 **HOST**: localhost
 **USER**: finace
 **PASSWORD**: app
+
+> Caso você tenha algum problema executando o container do _Workspace_ dentro do VSCODE também é possível executa-lo fora, basta estar dentro da pasta do repositório e em um terminal rodar o seguinte comando: `docker-compose up -d workspace`. Para entrar dentro do container: `docker-compose exec workspace zsh`
