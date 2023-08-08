@@ -42,7 +42,7 @@ A conexão com o banco de dados você pode fazer com o gerenciador de bancos de 
 Segue as credenciais para ambiente de desenvolvimento:
 
 **HOST**: localhost
-**USER**: finace
+**USER**: finance
 **PASSWORD**: app
 
 > Caso você tenha algum problema executando o container do _Workspace_ dentro do VSCODE também é possível executa-lo fora, basta estar dentro da pasta do repositório e em um terminal rodar o seguinte comando: `docker-compose up -d workspace`. Para entrar dentro do container: `docker-compose exec workspace zsh`
