@@ -34,6 +34,7 @@ Para executar a WEB, siga os passos:
 
 1. Em um terminal, acesse o diretório onde esta o clone do finance.app e execute o comando: `docker-compose up -d web`
 2. Após tudo ser executado, verifique se o container esta rodando com o comando: `docker-compose ps`. O container do WEB deverá estar UP.
+3. Na pasta do frontend, copie o conteúdo do arquivo `.env.example` para um novo arquivo `.env`
 
 Após executar todos os comandos acima rodando novamente `docker-compose ps` deve aparecer 4 containers ativos (api, web, workspace e datasource).
 
